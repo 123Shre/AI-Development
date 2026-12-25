@@ -1,0 +1,4 @@
+model,dims,recall@1,recall@3,recall@5,MRR@10,chunks/sec,query ms,MB per 100k
+all-MiniLM-L6-v2,384,0.6,0.8,0.95,0.724,23.047,3.452,153.6
+bge-small-en-v1.5,384,0.55,0.85,0.95,0.709,12.906,9.088,153.6
+e5-small-v2,384,0.475,0.825,0.925,0.661,12.377,7.818,153.6

@@ -1,0 +1,282 @@
+[
+  {
+    "query": "What measures help minimize the negative consequences of renewable energy infrastructure?",
+    "relevant": [
+      "10_Renewable_Energy.pdf#3"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How much electricity can a typical residential photovoltaic setup generate daily in a bright area?",
+    "relevant": [
+      "10_Renewable_Energy.pdf#3"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What type of planet is Neptune classified as?",
+    "relevant": [
+      "11_Our_Solar_System.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "When was Pluto officially designated as a dwarf planet?",
+    "relevant": [
+      "11_Our_Solar_System.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What is the purpose of modern vehicle safety features like collapsible front ends?",
+    "relevant": [
+      "01_Newtons_Laws_of_Motion.pdf#5"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How much strength is required to speed up a two-kilogram sphere at a rate of fifteen meters per second squared?",
+    "relevant": [
+      "01_Newtons_Laws_of_Motion.pdf#5"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What is the difference in how TCP and UDP handle data delivery?",
+    "relevant": [
+      "07_How_the_Internet_Works.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How does a web browser begin the process of displaying a site after you type a URL?",
+    "relevant": [
+      "07_How_the_Internet_Works.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What details should I track in my rest diary?",
+    "relevant": [
+      "13_Sleep_and_Its_Importance.pdf#4"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "Why might an afternoon beverage impact my evening slumber?",
+    "relevant": [
+      "13_Sleep_and_Its_Importance.pdf#4"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How many hours of rest should individuals between 18 and 60 get daily?",
+    "relevant": [
+      "13_Sleep_and_Its_Importance.pdf#1"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What chemical causes the urge for rest to accumulate while awake?",
+    "relevant": [
+      "13_Sleep_and_Its_Importance.pdf#1"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How long does it take for solar light to arrive at our planet?",
+    "relevant": [
+      "11_Our_Solar_System.pdf#0"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What percentage of the entire system's weight is contained within the Sun?",
+    "relevant": [
+      "11_Our_Solar_System.pdf#0"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What happens to the cost and amount available if a storm ruins the harvest?",
+    "relevant": [
+      "08_Supply_and_Demand.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How does the market balance out when the equations for buyers and sellers are equal?",
+    "relevant": [
+      "08_Supply_and_Demand.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What does the body accomplish while a person is resting?",
+    "relevant": [
+      "13_Sleep_and_Its_Importance.pdf#0"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How long does a typical sleep cycle last?",
+    "relevant": [
+      "13_Sleep_and_Its_Importance.pdf#0"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What are the main arguments presented in favor of creating segregated bicycle tracks in urban areas?",
+    "relevant": [
+      "09_Writing_a_Clear_Essay.pdf#4"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How does the text suggest handling the reduction of vehicle lanes?",
+    "relevant": [
+      "09_Writing_a_Clear_Essay.pdf#4"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "Where does moisture gather to create precipitation?",
+    "relevant": [
+      "06_The_Water_Cycle.pdf#1"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "Which water reservoir holds the smallest percentage of the Earth's supply?",
+    "relevant": [
+      "06_The_Water_Cycle.pdf#1"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "When is it necessary to consult a medical professional about rest issues?",
+    "relevant": [
+      "13_Sleep_and_Its_Importance.pdf#3"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What is a recommended initial treatment for persistent sleeplessness?",
+    "relevant": [
+      "13_Sleep_and_Its_Importance.pdf#3"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What is the formula to find the chance that either of two events happens?",
+    "relevant": [
+      "04_Introduction_to_Probability.pdf#1"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How do you calculate the odds of drawing a heart or a king from a deck of cards?",
+    "relevant": [
+      "04_Introduction_to_Probability.pdf#1"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What formula is used to find the number of ways to pick items when the sequence does not matter?",
+    "relevant": [
+      "04_Introduction_to_Probability.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How is Bayes' theorem expressed mathematically in terms of conditional probabilities?",
+    "relevant": [
+      "04_Introduction_to_Probability.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "Where are fats transported after being absorbed in the gut?",
+    "relevant": [
+      "02_The_Human_Digestive_System.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What is the function of the fluid produced by the liver and kept in the gallbladder?",
+    "relevant": [
+      "02_The_Human_Digestive_System.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What are the primary drawbacks associated with biomass power generation?",
+    "relevant": [
+      "10_Renewable_Energy.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How can power grid operators manage the unpredictable nature of solar and wind resources?",
+    "relevant": [
+      "10_Renewable_Energy.pdf#2"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What purpose do the salivary glands, liver, gallbladder, and pancreas serve in the body?",
+    "relevant": [
+      "02_The_Human_Digestive_System.pdf#0"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How does food travel down the throat to the stomach?",
+    "relevant": [
+      "02_The_Human_Digestive_System.pdf#0"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How do economists calculate the responsiveness of consumer demand to cost fluctuations?",
+    "relevant": [
+      "08_Supply_and_Demand.pdf#3"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What kind of market imbalance results when the government imposes a maximum legal price that sits underneath the market equilibrium?",
+    "relevant": [
+      "08_Supply_and_Demand.pdf#3"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How should I schedule my review sessions for optimal retention?",
+    "relevant": [
+      "14_How_Memory_Works.pdf#3"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What lifestyle habits contribute to maintaining a healthy brain?",
+    "relevant": [
+      "14_How_Memory_Works.pdf#3"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "What scale is used to represent the likelihood of an occurrence?",
+    "relevant": [
+      "04_Introduction_to_Probability.pdf#0"
+    ],
+    "origin": "llm"
+  },
+  {
+    "query": "How did the mathematical study of chance begin?",
+    "relevant": [
+      "04_Introduction_to_Probability.pdf#0"
+    ],
+    "origin": "llm"
+  }
+]
